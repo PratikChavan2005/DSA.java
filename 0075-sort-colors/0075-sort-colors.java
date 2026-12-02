@@ -1,41 +1,17 @@
+import java.util.Arrays;
 class Solution {
-    public void sortColors(int[] arr) {
-    int countzero = 0;
-    int countone = 0;
-    int counttwo = 0;
-    
-       for( int i=0;i<arr.length;i++){
-        if(arr[i]==0){
-            countzero++;
-        }
-        else if(arr[i]==1){
-            countone++;
-        }
-        else {
-            counttwo++;
-        }
+    public void sortColors(int[] nums) {
+            
+           for(int i = 0;i<nums.length;i++){
+           for(int j = i+1;j<nums.length;j++){
+               if(nums[i]>nums[j]){
+                   int temp = nums[i];
+                   nums[i]=nums[j];
+                   nums[j]=temp;
+               }
+           
        }
-      int i=0;
-       while(countzero>0){
-        
-        arr[i]=0;
-        i++;
-        countzero--;
-       }
-       while(countone>0){
-        
-        arr[i]=1;
-        i++;
-        countone--;
-       }
-       while(counttwo>0){
-        
-        
-        arr[i]=2;
-        i++;
-        counttwo--;
-       
-       }
-       }
-     
+            
     }
+    }
+}
