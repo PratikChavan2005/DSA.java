@@ -143,6 +143,7 @@
 | [0002-add-two-numbers](https://github.com/PratikChavan2005/DSA.java/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/PratikChavan2005/DSA.java/tree/master/0021-merge-two-sorted-lists) |
 | [0050-powx-n](https://github.com/PratikChavan2005/DSA.java/tree/master/0050-powx-n) |
+| [0206-reverse-linked-list](https://github.com/PratikChavan2005/DSA.java/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/PratikChavan2005/DSA.java/tree/master/0231-power-of-two) |
 | [0394-decode-string](https://github.com/PratikChavan2005/DSA.java/tree/master/0394-decode-string) |
 | [0509-fibonacci-number](https://github.com/PratikChavan2005/DSA.java/tree/master/0509-fibonacci-number) |
@@ -260,6 +261,7 @@
 | [0019-remove-nth-node-from-end-of-list](https://github.com/PratikChavan2005/DSA.java/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/PratikChavan2005/DSA.java/tree/master/0021-merge-two-sorted-lists) |
 | [0160-intersection-of-two-linked-lists](https://github.com/PratikChavan2005/DSA.java/tree/master/0160-intersection-of-two-linked-lists) |
+| [0206-reverse-linked-list](https://github.com/PratikChavan2005/DSA.java/tree/master/0206-reverse-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/PratikChavan2005/DSA.java/tree/master/0328-odd-even-linked-list) |
 ## Greedy
 |  |
