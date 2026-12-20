@@ -10,6 +10,7 @@
 | [0155-min-stack](https://github.com/PratikChavan2005/DSA.java/tree/master/0155-min-stack) |
 | [0227-basic-calculator-ii](https://github.com/PratikChavan2005/DSA.java/tree/master/0227-basic-calculator-ii) |
 | [0232-implement-queue-using-stacks](https://github.com/PratikChavan2005/DSA.java/tree/master/0232-implement-queue-using-stacks) |
+| [0234-palindrome-linked-list](https://github.com/PratikChavan2005/DSA.java/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/PratikChavan2005/DSA.java/tree/master/0394-decode-string) |
 | [0503-next-greater-element-ii](https://github.com/PratikChavan2005/DSA.java/tree/master/0503-next-greater-element-ii) |
 | [0901-online-stock-span](https://github.com/PratikChavan2005/DSA.java/tree/master/0901-online-stock-span) |
@@ -38,6 +39,7 @@
 | [0125-valid-palindrome](https://github.com/PratikChavan2005/DSA.java/tree/master/0125-valid-palindrome) |
 | [0160-intersection-of-two-linked-lists](https://github.com/PratikChavan2005/DSA.java/tree/master/0160-intersection-of-two-linked-lists) |
 | [0189-rotate-array](https://github.com/PratikChavan2005/DSA.java/tree/master/0189-rotate-array) |
+| [0234-palindrome-linked-list](https://github.com/PratikChavan2005/DSA.java/tree/master/0234-palindrome-linked-list) |
 | [0345-reverse-vowels-of-a-string](https://github.com/PratikChavan2005/DSA.java/tree/master/0345-reverse-vowels-of-a-string) |
 | [2000-reverse-prefix-of-word](https://github.com/PratikChavan2005/DSA.java/tree/master/2000-reverse-prefix-of-word) |
 | [3884-first-matching-character-from-both-ends](https://github.com/PratikChavan2005/DSA.java/tree/master/3884-first-matching-character-from-both-ends) |
@@ -145,6 +147,7 @@
 | [0050-powx-n](https://github.com/PratikChavan2005/DSA.java/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/PratikChavan2005/DSA.java/tree/master/0206-reverse-linked-list) |
 | [0231-power-of-two](https://github.com/PratikChavan2005/DSA.java/tree/master/0231-power-of-two) |
+| [0234-palindrome-linked-list](https://github.com/PratikChavan2005/DSA.java/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/PratikChavan2005/DSA.java/tree/master/0394-decode-string) |
 | [0509-fibonacci-number](https://github.com/PratikChavan2005/DSA.java/tree/master/0509-fibonacci-number) |
 ## Memoization
@@ -262,6 +265,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/PratikChavan2005/DSA.java/tree/master/0021-merge-two-sorted-lists) |
 | [0160-intersection-of-two-linked-lists](https://github.com/PratikChavan2005/DSA.java/tree/master/0160-intersection-of-two-linked-lists) |
 | [0206-reverse-linked-list](https://github.com/PratikChavan2005/DSA.java/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/PratikChavan2005/DSA.java/tree/master/0234-palindrome-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/PratikChavan2005/DSA.java/tree/master/0328-odd-even-linked-list) |
 ## Greedy
 |  |
