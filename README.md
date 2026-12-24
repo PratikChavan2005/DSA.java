@@ -135,6 +135,7 @@
 | [0189-rotate-array](https://github.com/PratikChavan2005/DSA.java/tree/master/0189-rotate-array) |
 | [0227-basic-calculator-ii](https://github.com/PratikChavan2005/DSA.java/tree/master/0227-basic-calculator-ii) |
 | [0231-power-of-two](https://github.com/PratikChavan2005/DSA.java/tree/master/0231-power-of-two) |
+| [0319-bulb-switcher](https://github.com/PratikChavan2005/DSA.java/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/PratikChavan2005/DSA.java/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/PratikChavan2005/DSA.java/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/PratikChavan2005/DSA.java/tree/master/0836-rectangle-overlap) |
@@ -279,4 +280,8 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/PratikChavan2005/DSA.java/tree/master/0141-linked-list-cycle) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/PratikChavan2005/DSA.java/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
