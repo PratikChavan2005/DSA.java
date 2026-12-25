@@ -119,6 +119,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/PratikChavan2005/DSA.java/tree/master/1004-max-consecutive-ones-iii) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/PratikChavan2005/DSA.java/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/PratikChavan2005/DSA.java/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/PratikChavan2005/DSA.java/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3875-construct-uniform-parity-array-i](https://github.com/PratikChavan2005/DSA.java/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/PratikChavan2005/DSA.java/tree/master/3903-smallest-stable-index-i) |
 ## Math
@@ -213,6 +214,7 @@
 | [0219-contains-duplicate-ii](https://github.com/PratikChavan2005/DSA.java/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/PratikChavan2005/DSA.java/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/PratikChavan2005/DSA.java/tree/master/0389-find-the-difference) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/PratikChavan2005/DSA.java/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Sorting
 |  |
 | ------- |
@@ -253,6 +255,7 @@
 | ------- |
 | [0043-multiply-strings](https://github.com/PratikChavan2005/DSA.java/tree/master/0043-multiply-strings) |
 | [3498-reverse-degree-of-a-string](https://github.com/PratikChavan2005/DSA.java/tree/master/3498-reverse-degree-of-a-string) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/PratikChavan2005/DSA.java/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Backtracking
 |  |
 | ------- |
@@ -276,6 +279,7 @@
 | [0206-reverse-linked-list](https://github.com/PratikChavan2005/DSA.java/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/PratikChavan2005/DSA.java/tree/master/0234-palindrome-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/PratikChavan2005/DSA.java/tree/master/0328-odd-even-linked-list) |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/PratikChavan2005/DSA.java/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Greedy
 |  |
 | ------- |
@@ -289,4 +293,16 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/PratikChavan2005/DSA.java/tree/master/0319-bulb-switcher) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/PratikChavan2005/DSA.java/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/PratikChavan2005/DSA.java/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+## Ordered Set
+|  |
+| ------- |
+| [3507-minimum-pair-removal-to-sort-array-i](https://github.com/PratikChavan2005/DSA.java/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 <!---LeetCode Topics End-->
