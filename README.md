@@ -120,6 +120,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/PratikChavan2005/DSA.java/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/PratikChavan2005/DSA.java/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/PratikChavan2005/DSA.java/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+| [3842-toggle-light-bulbs](https://github.com/PratikChavan2005/DSA.java/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/PratikChavan2005/DSA.java/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/PratikChavan2005/DSA.java/tree/master/3903-smallest-stable-index-i) |
 ## Math
@@ -215,6 +216,7 @@
 | [0242-valid-anagram](https://github.com/PratikChavan2005/DSA.java/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/PratikChavan2005/DSA.java/tree/master/0389-find-the-difference) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/PratikChavan2005/DSA.java/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+| [3842-toggle-light-bulbs](https://github.com/PratikChavan2005/DSA.java/tree/master/3842-toggle-light-bulbs) |
 ## Sorting
 |  |
 | ------- |
@@ -226,6 +228,7 @@
 | [0389-find-the-difference](https://github.com/PratikChavan2005/DSA.java/tree/master/0389-find-the-difference) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/PratikChavan2005/DSA.java/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/PratikChavan2005/DSA.java/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3842-toggle-light-bulbs](https://github.com/PratikChavan2005/DSA.java/tree/master/3842-toggle-light-bulbs) |
 ## Geometry
 |  |
 | ------- |
@@ -256,6 +259,7 @@
 | [0043-multiply-strings](https://github.com/PratikChavan2005/DSA.java/tree/master/0043-multiply-strings) |
 | [3498-reverse-degree-of-a-string](https://github.com/PratikChavan2005/DSA.java/tree/master/3498-reverse-degree-of-a-string) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/PratikChavan2005/DSA.java/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
+| [3842-toggle-light-bulbs](https://github.com/PratikChavan2005/DSA.java/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
 |  |
 | ------- |
