@@ -119,6 +119,7 @@
 | [0503-next-greater-element-ii](https://github.com/PratikChavan2005/DSA.java/tree/master/0503-next-greater-element-ii) |
 | [0704-binary-search](https://github.com/PratikChavan2005/DSA.java/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/PratikChavan2005/DSA.java/tree/master/1004-max-consecutive-ones-iii) |
+| [1539-kth-missing-positive-number](https://github.com/PratikChavan2005/DSA.java/tree/master/1539-kth-missing-positive-number) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/PratikChavan2005/DSA.java/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/PratikChavan2005/DSA.java/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/PratikChavan2005/DSA.java/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -188,6 +189,7 @@
 | [0035-search-insert-position](https://github.com/PratikChavan2005/DSA.java/tree/master/0035-search-insert-position) |
 | [0704-binary-search](https://github.com/PratikChavan2005/DSA.java/tree/master/0704-binary-search) |
 | [1004-max-consecutive-ones-iii](https://github.com/PratikChavan2005/DSA.java/tree/master/1004-max-consecutive-ones-iii) |
+| [1539-kth-missing-positive-number](https://github.com/PratikChavan2005/DSA.java/tree/master/1539-kth-missing-positive-number) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/PratikChavan2005/DSA.java/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Monotonic Stack
 |  |
