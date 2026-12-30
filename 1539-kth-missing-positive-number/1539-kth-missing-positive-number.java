@@ -18,9 +18,9 @@ class Solution {
         int ans = 0;
         for(int i = 0;i<list.size();i++){
             if(k==i+1){
-               ans=list.get(i);
+                return list.get(i);
             }
         }
-        return ans;
+        return -1;
     }
 }
