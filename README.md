@@ -320,4 +320,8 @@
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/PratikChavan2005/DSA.java/tree/master/2053-kth-distinct-string-in-an-array) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/PratikChavan2005/DSA.java/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
