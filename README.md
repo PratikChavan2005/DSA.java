@@ -73,6 +73,7 @@
 | [0394-decode-string](https://github.com/PratikChavan2005/DSA.java/tree/master/0394-decode-string) |
 | [1021-remove-outermost-parentheses](https://github.com/PratikChavan2005/DSA.java/tree/master/1021-remove-outermost-parentheses) |
 | [1544-make-the-string-great](https://github.com/PratikChavan2005/DSA.java/tree/master/1544-make-the-string-great) |
+| [1796-second-largest-digit-in-a-string](https://github.com/PratikChavan2005/DSA.java/tree/master/1796-second-largest-digit-in-a-string) |
 | [2000-reverse-prefix-of-word](https://github.com/PratikChavan2005/DSA.java/tree/master/2000-reverse-prefix-of-word) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/PratikChavan2005/DSA.java/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/PratikChavan2005/DSA.java/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -222,6 +223,7 @@
 | [0219-contains-duplicate-ii](https://github.com/PratikChavan2005/DSA.java/tree/master/0219-contains-duplicate-ii) |
 | [0242-valid-anagram](https://github.com/PratikChavan2005/DSA.java/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/PratikChavan2005/DSA.java/tree/master/0389-find-the-difference) |
+| [1796-second-largest-digit-in-a-string](https://github.com/PratikChavan2005/DSA.java/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/PratikChavan2005/DSA.java/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/PratikChavan2005/DSA.java/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3842-toggle-light-bulbs](https://github.com/PratikChavan2005/DSA.java/tree/master/3842-toggle-light-bulbs) |
